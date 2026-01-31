@@ -6,6 +6,7 @@ const api = axios.create({
   baseURL: API_BASE_URL,
 });
 
+
 export const accidentService = {
   createAccident: (data) => api.post('/accidents', data),
   getAccidentByAmbulance: (ambulanceId) => api.get(`/accidents?ambulanceId=${ambulanceId}`),
@@ -14,5 +15,6 @@ export const accidentService = {
 
 export const ambulanceService = {
   updateLocation: (id, location) => api.put(`/ambulances/${id}/location`, location),
-  getStatus: (id) => api.get(`/ambulances/${id}/status`)
+  getStatus: (id) => api.get(`/ambulances/${id}/status`),
+  getInRouteAmbulances: () => api.get('/ambulances/in-route')
 };

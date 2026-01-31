@@ -54,7 +54,7 @@ ambulance-system/
 
 ### Prerequisites
 - Node.js (v14+)
-- MongoDB (running on localhost:27017)
+- MongoDB (running on cloud/local)
 
 ### Backend Setup
 
@@ -78,7 +78,7 @@ node seed.js
 npm run dev
 ```
 
-Backend will run on http://localhost:5000
+Backend will run on https://emergency-care-system.onrender.com
 
 ### Frontend Setup
 
@@ -97,7 +97,7 @@ npm install
 npm start
 ```
 
-Frontend will run on http://localhost:3000
+Frontend will run on your deployment URL
 
 ## API Endpoints
 
